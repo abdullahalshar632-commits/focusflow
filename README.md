@@ -1,5 +1,9 @@
 # FocusFlow – Smart Study Tracker
 
+**Owner:** Abdullah Mohammed Abdullah Alshar (ID 26030309) — Innovation University, Faculty of Computers and Information Technology, 2026.
+
+© 2026 Abdullah Mohammed Abdullah Alshar. All rights reserved. See `LICENSE`.
+
 ## Project Overview
 FocusFlow is a C++ console application designed to help students track their study sessions, monitor daily progress, and analyze productivity.
 
